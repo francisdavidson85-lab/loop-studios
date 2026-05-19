@@ -1,0 +1,510 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+section{
+    background-image: url(images/desktop/image-hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 89px;
+}
+
+.ims{
+    border: 2px solid white;
+    width: 700px;
+    height: 370px;
+    color: white;
+    font-size: 70px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    padding-top: 40px;
+    font-family: "Josefin Sans", sans-serif;
+    margin-left: 80px;
+}
+   
+.img1{
+    width: auto;
+    height: 450px;
+}
+.loop{
+    width: 200px;
+}
+nav{
+     display: flex;
+     gap: 30px;
+     
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    height: fit-content;
+    font-family: "Alata", sans-serif;
+}
+.pop{
+    font-family: "Josefin Sans", sans-serif;
+    width: 600px;
+    font-size: 44px;
+    font-weight: 300;
+}
+main{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-left: 32px;
+    gap: 100px;
+    width: 1350px;
+    padding-top: 60px;
+}
+.main1{
+    position: relative;
+    display: flex;
+    align-items: end;
+    margin-right: 398px;
+    padding-right: 130px;
+}
+.ent{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 400px;
+    height: fit-content;
+    position: absolute;
+    gap: 15px;
+    left: 500px;
+    padding-top: 20px;
+    padding-left: 70px;
+}
+.ent p{
+    font-family: "Josefin Sans", sans-serif;
+}
+.section{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.topsection{
+    display: flex;
+    gap: 500px;
+    
+}
+.cont{
+     position: relative;
+}
+.cont img{
+    width: 100%;
+    height: auto;
+}
+.our{
+    font-family: "Josefin Sans", sans-serif;
+    width: 600px;
+    font-size: 44px;
+    font-weight: 300;
+    gap: 18px;
+}
+.pics{
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+
+}
+.lap{
+    width: 100px;
+    color: black;
+    border-width: 2px;
+}
+h2{
+    font-family: "Josefin Sans", sans-serif;
+    color: white;
+    position: absolute;
+    bottom: 40px;
+    left: 10px;
+}
+footer{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    height: 130px;
+    padding: 40px;
+}
+.att{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.val{
+    width: 250px;
+}
+.open{
+    display: none;
+}
+.new{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.apps{
+    display: flex;
+    gap: 10px;
+    padding-left: 130px;
+   
+}
+.hall{
+    color: white;
+    margin-right: 50px;
+}
+.buug{
+    display: none;
+}
+.num2{
+    display: none;
+}
+.num3{
+    display: none;
+}
+@media screen and (max-width: 768px) {
+    nav a {
+        display: none;
+    }
+    .buug{
+        display: flex;
+        padding-right: 80px;
+    }
+    section{
+        width: 100%;
+    }
+    header{
+        display: flex;
+        gap: 70px;
+    }
+    .ims{
+        width: 350px;
+        height: 280px;
+        font-size: 40px;
+        padding-left: 30px;
+        padding-top: 20px;
+    }
+    main{
+        display: none;
+    }
+    .num3{
+        display: flex;
+        flex-direction: column;
+    }
+    .img3{
+        width: 650px;
+        height: 500px;
+        padding-left: 100px;
+        padding-top: 80px;
+    }
+    .pop3{
+        font-family: "Josefin Sans", sans-serif;
+        width: 390px;
+        font-size: 45px;
+        font-weight: 100;
+        padding-top: 40px;
+        margin-left: 160px;
+    }
+    .soo3{
+        width: 500px;
+        font-size: 20px;
+        color: gray;
+        padding-left: 210px;
+        padding-top: 15px;
+    }
+    .our3{
+        font-family: "Josefin Sans", sans-serif;
+        width: 600px;
+        font-size: 50px;
+        font-weight: 100;
+        padding-top: 70px;
+        padding-left: 200px;
+    }
+    .topsect3{
+        display: flex;
+        flex-direction: column;
+    }
+    .pics3{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 50px;
+    }
+    .cont3{
+        position: relative;
+    }
+    .cont3 img{
+        width: 95%;
+        height: auto;
+        padding-left: 20px;
+    }
+    .cont3 h2{
+        display: flex;
+        padding-left: 20px;
+        bottom: 20px;
+        font-weight: 50;
+    }
+    .lap3{
+        width: 220px;
+        height: 60px;
+        border: 2px solid black;
+        font-size: 15px;
+        margin-left: 260px;
+        margin-bottom: 20px;
+        
+    }
+    footer{
+        flex-direction: column;
+        width: 768px;
+        height: 500px;
+    }
+    .att{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .open{
+        display: flex;
+        flex-direction: column;
+        padding-top: 20px;
+        padding-left: 280px;
+        gap: 25px;
+        font-size: 20px;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+    }
+    .val{
+        width: 220px;
+        margin-left: 220px;
+    }
+    .apps{
+        gap: 20px;
+        padding-left: 250px;
+    }
+    .hall{
+        padding-left: 210px;
+    }
+    }
+    @media screen and (max-width: 425px) {
+    section{
+        width: 425px;
+     } 
+    header{
+        padding: 40px;
+        gap: 30px;
+     }  
+    .buug{
+        display: flex;
+    }
+    .ims{
+        width: 290px;
+        height: 230px;
+        padding-left: 10px; 
+        font-size: 35px;
+    }
+    .img3{
+        width: 400px;
+        height: 350px;
+        padding-left: 15px;
+    }
+    .pop3{
+        margin-left: 40px;
+        font-size: 40px;
+    }
+    .soo3{
+        padding-left: 100px;
+        width: 300px;
+    }
+    .our3{
+        padding-left: 70px;
+    }
+    .cont3 img{
+        width: 95%;
+        height: auto;
+        padding-left: 20px;
+    }
+    .lap3{
+        margin-left: 90px;
+    }
+    footer{
+        width: 425px;
+    }
+    .val{
+        margin-left: 50px;
+    }
+    .open{
+        padding-left: 120px;
+    }
+    .apps{
+        padding-left: 70px;
+        padding-top: 30px;
+    }
+    .hall{
+        padding-left: 50px;
+        width: 400px;
+    }
+    }
+
+
+
+@media screen and (max-width: 375px) {
+    nav{
+        display: none;
+    }
+    section{
+        width: 400px;
+    }
+    header{
+        display: flex;
+        gap: 100px;
+        padding-left: 30px;
+        padding-top: 40px;
+    }
+    .buug{
+        display: flex;
+    }
+    .ims{
+        width: 300px;
+        height: 170px;
+        font-size: 30px;
+        padding-left: 20px;
+        padding-top: 20px;
+        margin-left: 40px;
+    }
+    main{
+        display: none;
+    }
+    .num2{
+        display: flex;
+        flex-direction: column;
+    }
+    .img2{
+        width: 350px;
+        height: 300px;
+        padding-left: 20px;
+        padding-top: 80px;
+    }
+    .pop2{
+        font-family: "Josefin Sans", sans-serif;
+        width: 500px;
+        font-size: 35px;
+        font-weight: 100;
+        padding-left: 35px;
+        padding-top: 40px;
+    }
+    .soo{
+        width: 300px;
+        padding-left: 50px;
+        padding-top: 15px;
+        font-weight: 20;
+    }
+    .our2{
+        font-family: "Josefin Sans", sans-serif;
+        width: 600px;
+        font-size: 35px;
+        font-weight: 100;
+        padding-top: 70px;
+        padding-left: 80px;
+    }
+    .topsect{
+        display: flex;
+        flex-direction: column;
+    }
+    .pics2{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 50px;
+    }
+    .cont2{
+        position: relative;
+    }
+    .cont2 img{
+        width: 95%;
+        height: auto;
+        padding-left: 20px;
+    }
+    .cont2 h2{
+        display: flex;
+        padding-left: 20px;
+        bottom: 20px;
+        font-weight: 50;
+    }
+    .lap2{
+        width: 150px;
+        height: 40px;
+        color: black;
+        border-width: 2px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 110px;
+        margin-bottom: 40px;
+    }
+    footer{
+        flex-direction: column;
+        height: 480px;
+    }
+    .att{
+        display: flex;
+        flex-direction: column;
+    }
+    .open{
+        display: flex;
+        flex-direction: column;
+        padding-top: 20px;
+        padding-left: 120px;
+        gap: 25px;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+    }
+    .apps{
+        gap: 20px;
+        padding-left: 70px;
+    }
+    .hall{
+        width: 300px;
+        color: grey;
+        padding-left: 50px;
+    }
+    .num3{
+        display: none;
+    }
+}
+@media screen and (max-width: 320px) {
+    .cont2 img{
+        width: 100%;
+        height: auto;
+        padding-left: 40px;
+    }
+    .cont2 h2{
+        display: flex;
+        padding-left: 50px;
+        bottom: 20px;
+        font-weight: 50;
+    }
+    footer{
+        width: 400px;
+    }
+    .val{
+        padding-right: 40px;
+    }
+}
